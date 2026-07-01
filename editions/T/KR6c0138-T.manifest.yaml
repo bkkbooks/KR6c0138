@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6c0138/T/v1
+canonical_location: https://kanripo.org/bkk/KR6c0138/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 般若波羅蜜多心經贊
+  identifiers:
+    krp: KR6c0138
+    cbeta: T33n1711
+    cbeta_old_id: T33n1711
+    authorityid: CA0000218
+    json_key: T1711
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T33/T33n1711.xml
+    old_id: T33n1711
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0138_000-T.yaml, hash: 'sha256:7dacb6d626c36b2f1bb93fb646e94ab31f30c5ff5c5725396bb29a38e6143de8'}
+  - {seq: 1, filename: KR6c0138_001-T.yaml, hash: 'sha256:26ee3a5bb108937c15bb20841c35bc2e8caef27ff9ff64db2041daa9ec49ccdd'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0138_000-T.markers.yaml, hash: 'sha256:b02eef59f11f1909f4cb28205e179df6c96392e93a74095d25016a3aad2c4a48'}
+  - {seq: 1, role: markers, filename: assets/KR6c0138_001-T.markers.yaml, hash: 'sha256:8dfa56ad1435a9ad8ccdd8355179c9a8574fa755767eb2eb45e953a0737e1bca'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0138_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 13475
+  label: 佛說般若波羅蜜多心經贊
+  type: juan
+  level: 1
+hash: sha256:aece39e6069cbe7c32e6f409421a81636fd15862b6b992b5e128e0c9c6887f2a

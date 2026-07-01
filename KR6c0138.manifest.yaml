@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6c0138/v1
+canonical_location: https://kanripo.org/bkk/KR6c0138/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 般若波羅蜜多心經贊
+  identifiers:
+    alt_id:
+    - T33n1711
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T33/T33n1711.xml
+    old_id: T33n1711
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0138_000.yaml, hash: 'sha256:7dacb6d626c36b2f1bb93fb646e94ab31f30c5ff5c5725396bb29a38e6143de8'}
+  - {seq: 1, filename: KR6c0138_001.yaml, hash: 'sha256:7309a1475daff43972a1ecd1613542e0980f56fb1cff38f84854d724997c8600'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6c0138_001.markers.yaml, hash: 'sha256:73daf4cc75128908137c73b6792175cef2c8b9f5061ef8076c6d5c44f6d91aee'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0138_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 13475
+  label: 佛說般若波羅蜜多心經贊
+  type: juan
+  level: 1
+hash: sha256:50adca16b8e1fd777208596b4b6ff511637dfd0517703c5d6117d44828de8fca
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
